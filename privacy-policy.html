@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — SyncSoft | Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #1FDBD0;
+      --secondary: #0A1F44;
+      --text: #1a2332;
+      --text-muted: #64748b;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--secondary) 0%, #145DA0 60%, var(--primary) 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+      color: #fff;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    header .logo span { color: var(--primary); }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      opacity: 0.95;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.85;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .lang-btn {
+      padding: 8px 20px;
+      border-radius: 999px;
+      border: 2px solid rgba(255,255,255,0.5);
+      background: transparent;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active, .lang-btn:hover {
+      background: #fff;
+      color: var(--secondary);
+      border-color: #fff;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    .section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    .section-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .section h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .section p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--text-muted);
+      font-size: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a { color: var(--primary); text-decoration: none; }
+
+    /* Language visibility */
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ar"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en { direction: ltr; }
+    body.en header { direction: ltr; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Sync<span>Soft</span></div>
+
+  <h1 data-lang="ar">سياسة الخصوصية</h1>
+  <h1 data-lang="en">Privacy Policy</h1>
+
+  <p data-lang="ar">نلتزم بحماية خصوصيتك وأمان بياناتك في كل وقت</p>
+  <p data-lang="en">We are committed to protecting your privacy and data security at all times</p>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('ar')">العربية</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Section 1 -->
+  <div class="section">
+    <div class="section-icon">📋</div>
+    <h2 data-lang="ar">البيانات التي نجمعها</h2>
+    <h2 data-lang="en">Data We Collect</h2>
+    <p data-lang="ar">عند تسجيل الدخول بحساب Google، نجمع الاسم وعنوان البريد الإلكتروني وصورة الملف الشخصي. نخزّن أيضاً بيانات العمل التي تُدخلها مثل المنتجات والفواتير والمخزون والمحافظ وسجلات العمليات.</p>
+    <p data-lang="en">When you sign in with Google, we collect your name, email address, and profile picture. We also store business data you enter, such as products, invoices, inventory, wallets, and transaction logs.</p>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section">
+    <div class="section-icon">🎯</div>
+    <h2 data-lang="ar">كيف نستخدم بياناتك</h2>
+    <h2 data-lang="en">How We Use Your Data</h2>
+    <p data-lang="ar">نستخدم بياناتك حصراً لتشغيل خدمات التطبيق: إدارة المتجر، نقطة البيع، تتبع المخزون، إدارة المحافظ والسجل المالي. لا نستخدم بياناتك لأغراض تسويقية أو إعلانية.</p>
+    <p data-lang="en">We use your data exclusively to operate app services: store management, point of sale, inventory tracking, wallets, and financial records. We do not use your data for marketing or advertising purposes.</p>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section">
+    <div class="section-icon">🤝</div>
+    <h2 data-lang="ar">مشاركة البيانات مع الأطراف الثالثة</h2>
+    <h2 data-lang="en">Sharing Data with Third Parties</h2>
+    <p data-lang="ar">لا نبيع بياناتك ولا نشاركها مع أطراف ثالثة لأغراض تجارية. نستخدم خدمات Google Firebase (Firestore, Auth, Crashlytics) لتشغيل التطبيق، وهي تخضع لسياسة خصوصية Google.</p>
+    <p data-lang="en">We do not sell or share your data with third parties for commercial purposes. We use Google Firebase services (Firestore, Auth, Crashlytics) to operate the app, which are subject to Google's Privacy Policy.</p>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="section">
+    <div class="section-icon">🗄️</div>
+    <h2 data-lang="ar">تخزين البيانات</h2>
+    <h2 data-lang="en">Data Storage</h2>
+    <p data-lang="ar">تُخزَّن جميع بياناتك على خوادم Firebase (Google Cloud) المؤمَّنة. يتحكم صاحب المتجر في بيانات متجره، ولا يمكن للمستخدمين الآخرين الوصول إليها إلا بالصلاحيات الممنوحة لهم.</p>
+    <p data-lang="en">All your data is stored on secured Firebase (Google Cloud) servers. The store owner controls their store data, and other users cannot access it except through permissions explicitly granted to them.</p>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="section">
+    <div class="section-icon">⚖️</div>
+    <h2 data-lang="ar">حقوقك</h2>
+    <h2 data-lang="en">Your Rights</h2>
+    <p data-lang="ar">يحق لك في أي وقت: طلب حذف بياناتك، أو تصدير بيانات متجرك، أو إلغاء وصول المستخدمين. للتواصل بشأن حقوقك، يرجى مراسلتنا عبر البريد الإلكتروني المذكور أدناه.</p>
+    <p data-lang="en">You may at any time: request deletion of your data, export your store data, or revoke user access. To exercise your rights, please contact us via the email address listed below.</p>
+  </div>
+
+  <!-- Section 6 -->
+  <div class="section">
+    <div class="section-icon">🔒</div>
+    <h2 data-lang="ar">أمان البيانات</h2>
+    <h2 data-lang="en">Data Security</h2>
+    <p data-lang="ar">نستخدم Firebase App Check للتحقق من صحة الطلبات ومنع الوصول غير المصرح به. يتم تشفير جميع الاتصالات عبر HTTPS. نراقب الأعطال تلقائياً عبر Firebase Crashlytics لتحسين استقرار التطبيق.</p>
+    <p data-lang="en">We use Firebase App Check to verify requests and prevent unauthorized access. All communications are encrypted via HTTPS. We automatically monitor crashes via Firebase Crashlytics to improve app stability.</p>
+  </div>
+
+  <!-- Section 7 -->
+  <div class="section">
+    <div class="section-icon">🔄</div>
+    <h2 data-lang="ar">التحديثات على هذه السياسة</h2>
+    <h2 data-lang="en">Updates to This Policy</h2>
+    <p data-lang="ar">قد نحدّث هذه السياسة من وقت لآخر. سيتم إخطارك بأي تغييرات جوهرية عبر التطبيق. الاستمرار في استخدام التطبيق بعد التحديث يعني موافقتك على السياسة الجديدة.</p>
+    <p data-lang="en">We may update this policy from time to time. You will be notified of any material changes through the app. Continuing to use the app after an update means you accept the new policy.</p>
+  </div>
+
+  <!-- Section 8 -->
+  <div class="section">
+    <div class="section-icon">✉️</div>
+    <h2 data-lang="ar">التواصل معنا</h2>
+    <h2 data-lang="en">Contact Us</h2>
+    <p data-lang="ar">لأي استفسار يتعلق بسياسة الخصوصية أو بياناتك، يرجى التواصل معنا عبر:<br><a href="mailto:abramakram1234@gmail.com" style="color:#1FDBD0;">abramakram1234@gmail.com</a></p>
+    <p data-lang="en">For any questions regarding the privacy policy or your data, please contact us at:<br><a href="mailto:abramakram1234@gmail.com" style="color:#1FDBD0;">abramakram1234@gmail.com</a></p>
+  </div>
+
+</main>
+
+<footer>
+  <span data-lang="ar">© 2026 SyncSoft — آخر تحديث: يونيو 2026</span>
+  <span data-lang="en">© 2026 SyncSoft — Last updated: June 2026</span>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.body.className = lang === 'en' ? 'en' : '';
+    document.documentElement.lang = lang === 'en' ? 'en' : 'ar';
+    document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.trim() === (lang === 'ar' ? 'العربية' : 'English'));
+    });
+  }
+</script>
+
+</body>
+</html>
